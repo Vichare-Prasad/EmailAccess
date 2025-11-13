@@ -1,0 +1,39 @@
+{
+  "files": {
+    "f97a79f00ec3daf3a677bafa9b19d6d6b122df27337a35256c6e6639dc1d081e": {
+      "original_name": "Shankarder chaudhary ICICI Bank_2.pdf",
+      "is_bank_statement": true,
+      "moved_to": "C:\\Users\\abcom\\Desktop\\server_access\\output\\unprocessed\\Shankarder chaudhary ICICI Bank_2.pdf",
+      "error": null,
+      "timestamp": 1763037094
+    },
+    "12d68401f3e5a0cb64a8ba42513fcbdb29c52b9def35f9f7765801edcbd91057": {
+      "original_name": "Sukanya Mooponnar HSBC Bank_2.pdf",
+      "is_bank_statement": true,
+      "moved_to": "C:\\Users\\abcom\\Desktop\\server_access\\output\\unprocessed\\Sukanya Mooponnar HSBC Bank_2.pdf",
+      "error": null,
+      "timestamp": 1763037094
+    },
+    "94493fe57b73f80f19412bcd8aad9fa04385a5ac163c9c4ff4410b3b54668949": {
+      "original_name": "Suruchi foods Cosmos bank_2.pdf",
+      "is_bank_statement": true,
+      "moved_to": "C:\\Users\\abcom\\Desktop\\server_access\\output\\unprocessed\\Suruchi foods Cosmos bank_2.pdf",
+      "error": null,
+      "timestamp": 1763037095
+    },
+    "df954521548cfae4a47300053a38ab29b52200b06f87da814a16a4af20f2d484": {
+      "original_name": "narpat.pdf",
+      "is_bank_statement": true,
+      "moved_to": "C:\\Users\\abcom\\Desktop\\server_access\\output\\unprocessed\\narpat.pdf",
+      "error": null,
+      "timestamp": 1763037096
+    },
+    "ba841a681ae79194d3a268adab5c3044778549a2ea5186a8ecb411784f228f8c": {
+      "original_name": "BASSEIN CATHOLIC (1).pdf",
+      "is_bank_statement": true,
+      "moved_to": "C:\\Users\\abcom\\Desktop\\server_access\\output\\unprocessed\\BASSEIN CATHOLIC (1).pdf",
+      "error": null,
+      "timestamp": 1763037394
+    }
+  }
+}
